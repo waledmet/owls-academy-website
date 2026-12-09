@@ -56,9 +56,9 @@ const translations = {
     "ar": "أكاديمية أولز مبادرة تعليمية مستقلة عبر الإنترنت، أطلقها وليد طرمان في 9 ديسمبر 2026 ويديرها بنفسه. تدعم الأكاديمية تقديم محتوى تعليمي بالعربية والإنجليزية، وتبدأ بدورات مجانية متاحة للجميع. وتركّز على تطبيق ما يتعلّمه الطلاب في مشروعات عملية.",
     "en": "OWLS Academy is an independent, founder-led online education initiative launched by Waleed Truman on December 9, 2026. The academy supports educational content in Arabic and English, starting with free public courses. It focuses on helping learners apply their skills through practical projects."
   },
-  "brandCopy": {
-    "ar": "ترمز حروف OWLS الأربعة إلى عائلة المؤسس، وترمز البومة إلى الحكمة والمعرفة والذكاء والرؤية.",
-    "en": "The four letters in OWLS represent the founder’s family. The owl represents wisdom, knowledge, intelligence, and vision."
+  "missionCopy": {
+    "ar": "نسعى إلى بناء جيل من المطورين والمهندسين القادرين على تحويل المعرفة النظرية إلى مهارات عملية، وبناء حلول برمجية حقيقية وفق أفضل الممارسات الهندسية.",
+    "en": "Our mission is to empower developers and engineers to turn theoretical knowledge into practical skills and build real-world software solutions using engineering best practices."
   },
   "areas": {
     "ar": "مجالات التعلم",
