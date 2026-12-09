@@ -148,9 +148,7 @@ function renderLanguage() {
   root.lang = language;
   root.dir = language === "ar" ? "rtl" : "ltr";
   for (const node of document.querySelectorAll("[data-text]")) {
-    const value = translate(node.dataset.text);
-    node.textContent = value;
-    if (node.dataset.text === "arabicName") node.hidden = !value;
+    node.textContent = translate(node.dataset.text);
   }
   document.querySelector("#language-code").textContent = language === "ar" ? "EN" : "AR";
   labelControl(languageToggle, "switchLanguage");

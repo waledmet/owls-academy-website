@@ -44,10 +44,6 @@ const translations = {
     "ar": "تابعنا على فيسبوك",
     "en": "Follow on Facebook"
   },
-  "arabicName": {
-    "ar": "أكاديمية أولز",
-    "en": ""
-  },
   "aboutTitle": {
     "ar": "عن أكاديمية أولز",
     "en": "About OWLS Academy"
