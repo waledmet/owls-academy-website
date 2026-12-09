@@ -25,6 +25,22 @@ function courseLink(label, url, className) {
   return link;
 }
 
+function courseDate(value) {
+  if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return null;
+
+  const parsed = new Date(value);
+  if (!Number.isFinite(parsed.getTime()) || parsed.toISOString().slice(0, 10) !== value) {
+    return null;
+  }
+
+  const date = element("time", new Intl.DateTimeFormat(language, {
+    dateStyle: "long",
+    timeZone: "UTC",
+  }).format(parsed));
+  date.dateTime = value;
+  return date;
+}
+
 function renderCourses() {
   const published = courses.filter(course => course.status === "published");
   catalog.replaceChildren();
@@ -49,12 +65,8 @@ function renderCourses() {
       `${translate("level")} · ${course.level[language]}`,
     ].join(" / ")));
 
-    const date = element("time", new Intl.DateTimeFormat(language, {
-      dateStyle: "long",
-      timeZone: "UTC",
-    }).format(new Date(course.publicationDate)));
-    date.dateTime = course.publicationDate;
-    card.append(date);
+    const date = courseDate(course.publicationDate);
+    if (date) card.append(date);
 
     const actions = element("div", null, "actions");
     if (course.youtubePlaylistUrl) {
@@ -97,8 +109,15 @@ function renderLanguage() {
     node.textContent = translate(node.dataset.text);
   }
   languageToggle.lang = language === "ar" ? "en" : "ar";
-  document.title = language === "ar" ? "أكاديمية أولز | OWLS Academy" : "OWLS Academy | Free Arabic Tech Education";
-  document.querySelector('meta[name="description"]').content = translate("description");
+  document.title = translate("pageTitle");
+  for (const meta of document.querySelectorAll('meta[property="og:title"], meta[name="twitter:title"]')) {
+    meta.content = document.title;
+  }
+  for (const meta of document.querySelectorAll('meta[name="description"], meta[property="og:description"], meta[name="twitter:description"]')) {
+    meta.content = translate("description");
+  }
+  document.querySelector('meta[property="og:locale"]').content = language === "ar" ? "ar_SA" : "en_US";
+  document.querySelector('meta[property="og:locale:alternate"]').content = language === "ar" ? "en_US" : "ar_SA";
 }
 
 function setMenu(open) {

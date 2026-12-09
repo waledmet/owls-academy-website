@@ -11,7 +11,7 @@ Each course has this shape:
   youtubePlaylistUrl: optional public HTTPS URL,
   githubRepositoryUrl: optional public HTTPS URL,
   lessons: [{ title: { ar: string, en: string }, url: optional public HTTPS URL }],
-  publicationDate: ISO date (YYYY-MM-DD) for published courses
+  publicationDate: optional ISO date (YYYY-MM-DD)
 }
 */
 const courses = [];

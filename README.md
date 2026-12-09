@@ -1,6 +1,6 @@
 # OWLS Academy
 
-The official website for OWLS Academy, an independent initiative providing free Arabic education in programming, software engineering, AI, and practical projects. The site uses HTML, CSS, and vanilla JavaScript.
+The official website for OWLS Academy. Courses and training in programming, software engineering, and artificial intelligence, practical projects, and technical consulting. The academy supports Arabic and English educational content, starting with free public courses. The site uses HTML, CSS, and vanilla JavaScript.
 
 ## Local preview
 
@@ -10,10 +10,10 @@ Run `python -m http.server 8000` from the repository root and open
 ## Maintenance
 
 - `index.html` contains the page structure, Arabic fallback copy, and official Facebook and Messenger links. Update repeated links together.
-- `assets/js/translations.js` holds Arabic and English strings keyed by each element's `data-text` attribute. Keep the Arabic fallback in `index.html` in sync.
-- `assets/js/courses.js` documents the course fields. Add bilingual details, an ISO publication date, and confirmed public links. The catalog displays only entries with status `published`. Published course repositories also appear in the footer.
+- `assets/js/translations.js` holds Arabic and English strings keyed by each element's `data-text` attribute. Keep the Arabic fallback and social metadata in `index.html` in sync.
+- `assets/js/courses.js` documents the course fields. Add bilingual details and confirmed public links. Use an ISO publication date (YYYY-MM-DD) when known. The catalog displays only entries with status `published`. Published course repositories also appear in the footer.
 - `assets/js/main.js` handles navigation, language, theme controls, and catalog rendering. `preferences.js` applies the saved theme before rendering.
-- `assets/css/style.css` defines the layouts and themes. `assets/images/` contains the approved master logo, social cover, and a favicon resized from the logo.
+- `assets/css/style.css` defines the layouts and themes. `assets/images/` contains the approved master logo, optimized header and hero derivatives, optimized social cover, and favicon.
 - Add the founder's existing YouTube channel link once its exact public URL is confirmed. Add projects in `index.html` when there are genuine public materials to share.
 
 ## GitHub Pages
