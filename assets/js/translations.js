@@ -1,0 +1,231 @@
+/* Arabic is also present in the HTML for the initial and no-script view. */
+const translations = {
+  "skip": {
+    "ar": "انتقل إلى المحتوى",
+    "en": "Skip to content"
+  },
+  "home": {
+    "ar": "الرئيسية",
+    "en": "Home"
+  },
+  "about": {
+    "ar": "عن الأكاديمية",
+    "en": "About"
+  },
+  "courses": {
+    "ar": "الدورات",
+    "en": "Courses"
+  },
+  "projects": {
+    "ar": "المشاريع",
+    "en": "Projects"
+  },
+  "founder": {
+    "ar": "المؤسس",
+    "en": "Founder"
+  },
+  "services": {
+    "ar": "الخدمات",
+    "en": "Services"
+  },
+  "contact": {
+    "ar": "تواصل",
+    "en": "Contact"
+  },
+  "menu": {
+    "ar": "القائمة",
+    "en": "Menu"
+  },
+  "lang": {
+    "ar": "English",
+    "en": "العربية"
+  },
+  "theme": {
+    "ar": "المظهر",
+    "en": "Theme"
+  },
+  "light": {
+    "ar": "فاتح",
+    "en": "Light"
+  },
+  "dark": {
+    "ar": "داكن",
+    "en": "Dark"
+  },
+  "system": {
+    "ar": "النظام",
+    "en": "System"
+  },
+  "tag": {
+    "ar": "From Learning to Real Engineering",
+    "en": "From Learning to Real Engineering"
+  },
+  "intro": {
+    "ar": "محتوى تعليمي عربي في البرمجة وهندسة البرمجيات والذكاء الاصطناعي، مع التركيز على التطبيق العملي.",
+    "en": "Free Arabic educational content in programming, software engineering, and AI, with an emphasis on building real projects."
+  },
+  "explore": {
+    "ar": "استكشف الدورات",
+    "en": "Explore Courses"
+  },
+  "follow": {
+    "ar": "تابع أكاديمية أولز",
+    "en": "Follow OWLS Academy"
+  },
+  "arabicName": {
+    "ar": "أكاديمية أولز",
+    "en": "أكاديمية أولز"
+  },
+  "aboutTitle": {
+    "ar": "عن أكاديمية أولز",
+    "en": "About OWLS Academy"
+  },
+  "aboutCopy": {
+    "ar": "أكاديمية أولز مبادرة تعليمية مستقلة عبر الإنترنت، أطلقها وليد ترومان في 9 ديسمبر 2026 ويديرها بنفسه. تقدم الأكاديمية محتوى تعليمياً عربياً مجانياً ومتاحاً للجميع، وتساعد المتعلمين على تطبيق ما يتعلمونه في مشاريع عملية.",
+    "en": "OWLS Academy is an independent online education initiative launched on December 9, 2026 by Waleed Truman, who runs it himself. Its mission is to make free Arabic educational content available to everyone and help learners apply what they learn through practical projects."
+  },
+  "brandCopy": {
+    "ar": "ترمز حروف OWLS الأربعة إلى عائلة المؤسس، وترمز البومة إلى الحكمة والمعرفة والذكاء والرؤية.",
+    "en": "The four letters in OWLS represent the founder’s family. The owl represents wisdom, knowledge, intelligence, and vision."
+  },
+  "areas": {
+    "ar": "مجالات التعلم",
+    "en": "Learning areas"
+  },
+  "programming": {
+    "ar": "البرمجة",
+    "en": "Programming"
+  },
+  "programmingCopy": {
+    "ar": "تعلّم أساسيات كتابة الشيفرة وتنظيمها وحل المشكلات خطوة بخطوة.",
+    "en": "Learn to write and organize code and solve problems step by step."
+  },
+  "engineering": {
+    "ar": "هندسة البرمجيات",
+    "en": "Software Engineering"
+  },
+  "engineeringCopy": {
+    "ar": "تعرّف على تصميم البرمجيات واختبارها وتطويرها بحيث يسهل صيانتها.",
+    "en": "Explore how to design, test, and build maintainable software."
+  },
+  "ai": {
+    "ar": "الذكاء الاصطناعي",
+    "en": "Artificial Intelligence"
+  },
+  "aiCopy": {
+    "ar": "تعرّف على مفاهيم الذكاء الاصطناعي وكيفية دمج أدواته في التطبيقات.",
+    "en": "Understand AI concepts and learn how to integrate AI tools into applications."
+  },
+  "practical": {
+    "ar": "المشاريع العملية",
+    "en": "Practical Projects"
+  },
+  "practicalCopy": {
+    "ar": "طبّق ما تعلّمته من خلال تمارين وأمثلة ومشاريع تجمع المهارات التي اكتسبتها.",
+    "en": "Apply what you learn through exercises, examples, and projects that bring your skills together."
+  },
+  "courseEmpty": {
+    "ar": "الدورة الأولى قيد الإعداد",
+    "en": "The first course is in preparation"
+  },
+  "courseCopy": {
+    "ar": "ستظهر الدورات هنا عند نشرها على قناة المؤسس الحالية على يوتيوب.",
+    "en": "Courses will appear here once published on the founder’s existing YouTube channel."
+  },
+  "projectEmpty": {
+    "ar": "المشاريع التعليمية قيد الإعداد",
+    "en": "Educational projects are in preparation"
+  },
+  "projectCopy": {
+    "ar": "ستجد هنا الشيفرة المصدرية والتمارين والأمثلة والتطبيقات العملية عند نشرها.",
+    "en": "Source code, exercises, examples, and practical implementations will appear here when published."
+  },
+  "founderTitle": {
+    "ar": "وليد ترومان",
+    "en": "Waleed Truman"
+  },
+  "role": {
+    "ar": "المؤسس والمدرّب",
+    "en": "Founder and instructor"
+  },
+  "bio": {
+    "ar": "وليد ترومان قائد فريق ومهندس برمجيات أول متكامل (Full-Stack)، يعمل في البرمجة منذ عام 2009. تشمل خبرته بناء برمجيات للمؤسسات وقيادة فرق التطوير، والعمل بتقنيات Python وDjango وDjango REST Framework وReact وNext.js وMySQL وPostgreSQL. يهتم بهندسة الذكاء الاصطناعي وتعليم هندسة البرمجيات بأسلوب عملي.",
+    "en": "Waleed Truman is a Team Lead and Senior Full-Stack Software Engineer with professional programming experience dating back to 2009. He has built enterprise software and led development teams, working with Python, Django, Django REST Framework, React, Next.js, MySQL, and PostgreSQL. His interests include AI engineering and practical software engineering education."
+  },
+  "servicesCopy": {
+    "ar": "هذه مجالات دعم قد تقدمها الأكاديمية مستقبلاً. يتطلب تقديم أي خدمة تجارية موافقة منفصلة من المؤسس والالتزام بالمتطلبات المعمول بها.",
+    "en": "These are areas where the academy may offer support in the future. Any commercial service requires separate approval from the owner and is subject to applicable requirements."
+  },
+  "training": {
+    "ar": "التدريب المتخصص",
+    "en": "Specialized training"
+  },
+  "mentoring": {
+    "ar": "الإرشاد التقني الفردي",
+    "en": "Individual technical mentoring"
+  },
+  "guidance": {
+    "ar": "التوجيه في هندسة البرمجيات",
+    "en": "Software engineering guidance"
+  },
+  "review": {
+    "ar": "مراجعة الشيفرة",
+    "en": "Code review"
+  },
+  "graduation": {
+    "ar": "الإرشاد والإشراف التقني لمشاريع التخرج",
+    "en": "Graduation project mentoring and technical supervision"
+  },
+  "development": {
+    "ar": "التوجيه للتطوير المهني",
+    "en": "Professional development guidance"
+  },
+  "academic": {
+    "ar": "يهدف دعم مشاريع التخرج إلى مساعدة الطلاب على التعلّم وتنفيذ أعمالهم بأنفسهم. يتحمّل الطلاب مسؤولية إنجاز متطلباتهم الأكاديمية.",
+    "en": "Graduation project mentoring helps students learn and implement their own work. Students remain responsible for completing their academic assignments."
+  },
+  "contactCopy": {
+    "ar": "تابع صفحتنا الرسمية على فيسبوك للاطّلاع على جديد الأكاديمية، ويسعدنا استقبال استفساراتك التعليمية عبر ماسنجر.",
+    "en": "Follow our official Facebook page for academy updates. We welcome your educational questions on Messenger."
+  },
+  "facebook": {
+    "ar": "الصفحة الرسمية على فيسبوك",
+    "en": "Official Facebook page"
+  },
+  "messenger": {
+    "ar": "راسلنا عبر ماسنجر",
+    "en": "Message us on Messenger"
+  },
+  "founded": {
+    "ar": "أسّسها وليد ترومان · 9 ديسمبر 2026",
+    "en": "Founded by Waleed Truman · Established December 9, 2026"
+  },
+  "rights": {
+    "ar": "© 2026 OWLS Academy. جميع الحقوق محفوظة.",
+    "en": "© 2026 OWLS Academy. All rights reserved."
+  },
+  "playlist": {
+    "ar": "قائمة التشغيل على يوتيوب",
+    "en": "YouTube playlist"
+  },
+  "repository": {
+    "ar": "مستودع الشيفرة",
+    "en": "Source repository"
+  },
+  "lessons": {
+    "ar": "الدروس",
+    "en": "Lessons"
+  },
+  "category": {
+    "ar": "المجال",
+    "en": "Category"
+  },
+  "level": {
+    "ar": "المستوى",
+    "en": "Level"
+  },
+  "description": {
+    "ar": "أكاديمية أولز مبادرة مستقلة تقدّم محتوى تعليمياً عربياً مجانياً في البرمجة وهندسة البرمجيات والذكاء الاصطناعي.",
+    "en": "OWLS Academy provides free Arabic educational content in programming, software engineering, AI, and practical projects."
+  }
+};
