@@ -1,4 +1,4 @@
-/* Arabic is also present in the HTML for the initial and no-script view. */
+/* English is also present in the HTML for the initial and no-script view. */
 const translations = {
   "skip": {
     "ar": "انتقل إلى المحتوى",
@@ -32,30 +32,6 @@ const translations = {
     "ar": "تواصل",
     "en": "Contact"
   },
-  "menu": {
-    "ar": "القائمة",
-    "en": "Menu"
-  },
-  "lang": {
-    "ar": "English",
-    "en": "العربية"
-  },
-  "theme": {
-    "ar": "المظهر",
-    "en": "Theme"
-  },
-  "light": {
-    "ar": "فاتح",
-    "en": "Light"
-  },
-  "dark": {
-    "ar": "داكن",
-    "en": "Dark"
-  },
-  "system": {
-    "ar": "النظام",
-    "en": "System"
-  },
   "tag": {
     "ar": "From Learning to Real Engineering.",
     "en": "From Learning to Real Engineering."
@@ -65,12 +41,12 @@ const translations = {
     "en": "Explore Courses"
   },
   "follow": {
-    "ar": "تابع أكاديمية أولز",
-    "en": "Follow OWLS Academy"
+    "ar": "تابعنا على فيسبوك",
+    "en": "Follow on Facebook"
   },
   "arabicName": {
     "ar": "أكاديمية أولز",
-    "en": "أكاديمية أولز"
+    "en": ""
   },
   "aboutTitle": {
     "ar": "عن أكاديمية أولز",
@@ -197,8 +173,8 @@ const translations = {
     "en": "Founded by Waleed Truman · Established December 9, 2026"
   },
   "rights": {
-    "ar": "© 2026 OWLS Academy. جميع الحقوق محفوظة.",
-    "en": "© 2026 OWLS Academy. All rights reserved."
+    "ar": "جميع الحقوق محفوظة.",
+    "en": "All rights reserved."
   },
   "playlist": {
     "ar": "قائمة التشغيل على يوتيوب",
@@ -239,5 +215,25 @@ const translations = {
   "pageTitle": {
     "ar": "أكاديمية أولز | OWLS Academy",
     "en": "OWLS Academy | From Learning to Real Engineering"
+  },
+  "switchLanguage": {
+    "ar": "التبديل إلى الإنجليزية",
+    "en": "Switch to Arabic"
+  },
+  "switchToLight": {
+    "ar": "التبديل إلى المظهر الفاتح",
+    "en": "Switch to light mode"
+  },
+  "switchToDark": {
+    "ar": "التبديل إلى المظهر الداكن",
+    "en": "Switch to dark mode"
+  },
+  "openMenu": {
+    "ar": "فتح قائمة التنقل",
+    "en": "Open navigation menu"
+  },
+  "closeMenu": {
+    "ar": "إغلاق قائمة التنقل",
+    "en": "Close navigation menu"
   }
 };

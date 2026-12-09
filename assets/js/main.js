@@ -2,11 +2,14 @@ const root = document.documentElement;
 const navigation = document.querySelector("#navigation");
 const menuToggle = document.querySelector("#menu-toggle");
 const languageToggle = document.querySelector("#language-toggle");
-const themeSelect = document.querySelector("#theme-select");
+const themeToggle = document.querySelector("#theme-toggle");
+const controls = document.querySelector(".controls");
+const compactHeader = matchMedia("(max-width: 900px)");
+const systemTheme = matchMedia("(prefers-color-scheme: dark)");
 const catalog = document.querySelector("#course-catalog");
 const emptyCatalog = catalog.firstElementChild;
 const footerRepositories = document.querySelector("#footer-repositories");
-let language = preferences.get("language") === "en" ? "en" : "ar";
+let language = initialLanguage;
 
 function translate(key) {
   return translations[key][language];
@@ -23,6 +26,20 @@ function courseLink(label, url, className) {
   const link = element("a", label, className);
   link.href = url;
   return link;
+}
+
+function localized(field) {
+  const value = field?.[language];
+  return typeof value === "string" ? value.trim() : "";
+}
+
+function publicLink(value) {
+  if (typeof value !== "string") return false;
+  try {
+    return new URL(value).protocol === "https:";
+  } catch {
+    return false;
+  }
 }
 
 function courseDate(value) {
@@ -42,16 +59,18 @@ function courseDate(value) {
 }
 
 function renderCourses() {
-  const published = courses.filter(course => course.status === "published");
   catalog.replaceChildren();
   const repositories = new Map();
 
-  for (const course of published) {
+  for (const course of courses) {
+    if (course?.status !== "published" || typeof course.id !== "string" || !course.id.trim()) continue;
+    const title = localized(course.title);
+    if (!title) continue;
+
     const card = element("article", null, "card course");
-    const title = course.title[language];
     card.id = `course-${course.id}`;
 
-    if (course.thumbnail) {
+    if (typeof course.thumbnail === "string" && course.thumbnail.trim()) {
       const image = element("img");
       image.src = course.thumbnail;
       image.alt = "";
@@ -59,41 +78,52 @@ function renderCourses() {
       card.append(image);
     }
 
-    card.append(element("h3", title), element("p", course.description[language]));
-    card.append(element("p", [
-      `${translate("category")} · ${course.category[language]}`,
-      `${translate("level")} · ${course.level[language]}`,
-    ].join(" / ")));
+    card.append(element("h3", title));
+    const description = localized(course.description);
+    if (description) card.append(element("p", description));
+    const detailsText = ["category", "level"].flatMap(key => {
+      const value = localized(course[key]);
+      return value ? [`${translate(key)} · ${value}`] : [];
+    });
+    if (detailsText.length) card.append(element("p", detailsText.join(" / ")));
 
     const date = courseDate(course.publicationDate);
     if (date) card.append(date);
 
     const actions = element("div", null, "actions");
-    if (course.youtubePlaylistUrl) {
+    if (publicLink(course.youtubePlaylistUrl)) {
       actions.append(courseLink(translate("playlist"), course.youtubePlaylistUrl, "button primary"));
     }
-    if (course.githubRepositoryUrl) {
+    if (publicLink(course.githubRepositoryUrl)) {
       actions.append(courseLink(translate("repository"), course.githubRepositoryUrl, "button"));
       repositories.set(course.githubRepositoryUrl, title);
     }
     if (actions.childElementCount) card.append(actions);
 
-    if (course.lessons.length) {
-      const details = element("details");
+    if (Array.isArray(course.lessons)) {
       const lessons = element("ol");
       for (const lesson of course.lessons) {
+        const label = localized(lesson?.title);
+        if (!label) continue;
         const item = element("li");
-        const label = lesson.title[language];
-        item.append(lesson.url ? courseLink(label, lesson.url) : label);
+        item.append(publicLink(lesson.url) ? courseLink(label, lesson.url) : label);
         lessons.append(item);
       }
-      details.append(element("summary", translate("lessons")), lessons);
-      card.append(details);
+      if (lessons.childElementCount) {
+        const details = element("details");
+        details.append(element("summary", translate("lessons")), lessons);
+        card.append(details);
+      }
     }
     catalog.append(card);
   }
 
-  if (!published.length) catalog.append(emptyCatalog);
+  if (!catalog.childElementCount) {
+    for (const node of emptyCatalog.querySelectorAll("[data-text]")) {
+      node.textContent = translate(node.dataset.text);
+    }
+    catalog.append(emptyCatalog);
+  }
   footerRepositories.replaceChildren();
   for (const [url, title] of repositories) {
     footerRepositories.append(courseLink(`${translate("repository")} · ${title}`, url));
@@ -101,14 +131,31 @@ function renderCourses() {
   footerRepositories.hidden = !repositories.size;
 }
 
+function labelControl(control, key) {
+  const label = translate(key);
+  control.setAttribute("aria-label", label);
+  control.title = label;
+}
+
+function renderTheme() {
+  const dark = (root.dataset.theme || (systemTheme.matches ? "dark" : "light")) === "dark";
+  themeToggle.querySelector('[data-icon="sun"]').toggleAttribute("hidden", !dark);
+  themeToggle.querySelector('[data-icon="moon"]').toggleAttribute("hidden", dark);
+  labelControl(themeToggle, dark ? "switchToLight" : "switchToDark");
+}
+
 function renderLanguage() {
   root.lang = language;
   root.dir = language === "ar" ? "rtl" : "ltr";
-  renderCourses();
   for (const node of document.querySelectorAll("[data-text]")) {
-    node.textContent = translate(node.dataset.text);
+    const value = translate(node.dataset.text);
+    node.textContent = value;
+    if (node.dataset.text === "arabicName") node.hidden = !value;
   }
-  languageToggle.lang = language === "ar" ? "en" : "ar";
+  document.querySelector("#language-code").textContent = language === "ar" ? "EN" : "AR";
+  labelControl(languageToggle, "switchLanguage");
+  renderTheme();
+  labelControl(menuToggle, navigation.classList.contains("is-open") ? "closeMenu" : "openMenu");
   document.title = translate("pageTitle");
   for (const meta of document.querySelectorAll('meta[property="og:title"], meta[name="twitter:title"]')) {
     meta.content = document.title;
@@ -123,6 +170,24 @@ function renderLanguage() {
 function setMenu(open) {
   navigation.classList.toggle("is-open", open);
   menuToggle.setAttribute("aria-expanded", String(open));
+  menuToggle.querySelector('[data-icon="open"]').toggleAttribute("hidden", open);
+  menuToggle.querySelector('[data-icon="close"]').toggleAttribute("hidden", !open);
+  labelControl(menuToggle, open ? "closeMenu" : "openMenu");
+}
+
+function layoutNavigation() {
+  const focused = document.activeElement;
+  const navFocused = navigation.contains(focused);
+  setMenu(false);
+  // Move the same nav links so keyboard order follows each layout.
+  if (compactHeader.matches) {
+    controls.after(navigation);
+    if (navFocused) menuToggle.focus();
+  } else {
+    controls.before(navigation);
+    if (navFocused) focused.focus();
+    if (focused === menuToggle) navigation.querySelector("a").focus();
+  }
 }
 
 menuToggle.addEventListener("click", () => setMenu(!navigation.classList.contains("is-open")));
@@ -142,21 +207,30 @@ document.querySelector(".site-header").addEventListener("keydown", event => {
     menuToggle.focus();
   }
 });
-matchMedia("(max-width: 760px)").addEventListener("change", () => setMenu(false));
+document.querySelector(".site-header").addEventListener("focusout", event => {
+  if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) setMenu(false);
+});
+compactHeader.addEventListener("change", layoutNavigation);
 
 languageToggle.addEventListener("click", () => {
   language = language === "ar" ? "en" : "ar";
   preferences.set("language", language);
   renderLanguage();
+  renderCourses();
 });
 
-const savedTheme = preferences.get("theme");
-themeSelect.value = savedTheme === "light" || savedTheme === "dark" ? savedTheme : "system";
-themeSelect.addEventListener("change", () => {
-  preferences.set("theme", themeSelect.value);
-  preferences.applyTheme(themeSelect.value);
+themeToggle.addEventListener("click", () => {
+  const current = root.dataset.theme || (systemTheme.matches ? "dark" : "light");
+  const next = current === "dark" ? "light" : "dark";
+  preferences.applyTheme(next);
+  preferences.set("theme", next);
+  renderTheme();
 });
+systemTheme.addEventListener("change", renderTheme);
 
 renderLanguage();
 root.classList.add("js");
-document.querySelector(".controls").hidden = false;
+controls.hidden = false;
+layoutNavigation();
+root.classList.remove("localizing");
+renderCourses();
