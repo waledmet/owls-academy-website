@@ -113,8 +113,8 @@ const translations = {
     "en": "Founder & Instructor"
   },
   "servicesCopy": {
-    "ar": "الدورات المجانية المتاحة للجميع هي أول ما تخطط الأكاديمية لتقديمه. توضّح المجالات أدناه توجهها التعليمي والمهني. وقد تقدّم مستقبلاً تدريبًا متخصصًا وإرشادًا واستشارات بعد الحصول على الموافقة اللازمة واستيفاء المتطلبات المعمول بها.",
-    "en": "Free public courses are the academy’s first planned offering. The areas below describe its educational and professional focus. Specialized training, mentoring and consulting are possible future activities requiring separate approval and applicable requirements."
+    "ar": "الدورات المجانية المتاحة للجميع هي أول ما تخطط الأكاديمية لتقديمه. توضّح المجالات السبعة أدناه توجهها التعليمي والمهني. وقد تشمل الأنشطة المستقبلية دورات متخصصة، وتدريبًا فرديًا وجماعيًا، وإرشادًا تقنيًا، واستشارات. ويتطلب أي نشاط تجاري موافقة منفصلة من المؤسس واستيفاء المتطلبات المعمول بها.",
+    "en": "Free public courses are the academy’s first planned offering. The seven focus areas below describe its educational and professional direction. Future activities may include specialized courses, individual and group training, technical mentoring, and consulting. Any commercial activity requires separate owner authorization and must meet applicable requirements."
   },
   "mentoring": {
     "ar": "الإرشاد التقني",
@@ -229,7 +229,7 @@ const translations = {
     "en": "Educational qualifications"
   },
   "degree": {
-    "ar": "بكالوريوس هندسة الاتصالات والإلكترونيات – جامعة المنصورة.",
+    "ar": "بكالوريوس هندسة الاتصالات (الإلكترونيات) – جامعة المنصورة.",
     "en": "Bachelor's Degree in Communication Engineering (Electronics), Mansoura University."
   },
   "diploma": {
