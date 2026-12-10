@@ -25,15 +25,15 @@ const translations = {
     "en": "Founder"
   },
   "services": {
-    "ar": "الخدمات",
-    "en": "Services"
+    "ar": "المجالات التعليمية والمهنية",
+    "en": "Academic and professional focus"
   },
   "contact": {
     "ar": "تواصل",
     "en": "Contact"
   },
   "tag": {
-    "ar": "From Learning to Real Engineering.",
+    "ar": "من التعلم إلى الهندسة الحقيقية.",
     "en": "From Learning to Real Engineering."
   },
   "explore": {
@@ -49,48 +49,44 @@ const translations = {
     "en": "About OWLS Academy"
   },
   "aboutCopy": {
-    "ar": "أكاديمية أولز مبادرة تعليمية مستقلة عبر الإنترنت، أطلقها وليد طرمان في 9 ديسمبر 2026 ويديرها بنفسه. تدعم الأكاديمية تقديم محتوى تعليمي بالعربية والإنجليزية، وتبدأ بدورات مجانية متاحة للجميع. وتركّز على تطبيق ما يتعلّمه الطلاب في مشروعات عملية.",
-    "en": "OWLS Academy is an independent, founder-led online education initiative launched by Waleed Truman on December 9, 2026. The academy supports educational content in Arabic and English, starting with free public courses. It focuses on helping learners apply their skills through practical projects."
+    "ar": "أكاديمية أولز مبادرة تعليمية مستقلة عبر الإنترنت أسّسها المهندس وليد طرمان في 9 ديسمبر 2026. تدعم الأكاديمية المحتوى التعليمي بالعربية والإنجليزية، وتبدأ بدورات مجانية متاحة للجميع ومشروعات عملية.",
+    "en": "OWLS Academy is an independent online education initiative founded by Eng. Waleed Truman on December 9, 2026. It supports educational content in Arabic and English, starting with free public courses and practical projects."
   },
   "missionCopy": {
     "ar": "نسعى إلى بناء جيل من المطورين والمهندسين القادرين على تحويل المعرفة النظرية إلى مهارات عملية، وبناء حلول برمجية حقيقية وفق أفضل الممارسات الهندسية.",
     "en": "Our mission is to empower developers and engineers to turn theoretical knowledge into practical skills and build real-world software solutions using engineering best practices."
   },
-  "areas": {
-    "ar": "مجالات التعلم",
-    "en": "Learning areas"
-  },
   "programming": {
-    "ar": "البرمجة",
-    "en": "Programming"
+    "ar": "تعليم البرمجة",
+    "en": "Programming Education"
   },
   "programmingCopy": {
-    "ar": "تعلّم أساسيات كتابة الشيفرة وتنظيمها وحل المشكلات خطوة بخطوة.",
-    "en": "Learn to write and organize code and solve problems step by step."
+    "ar": "دورات تعليمية في ⁦Python⁩ و⁦C⁩ و⁦C++⁩ ولغات البرمجة، من الأساسيات إلى التطبيق العملي، للطلاب والمبتدئين.",
+    "en": "Programming education covering Python, C, C++, and other languages, from fundamentals to practical application for students and beginners."
   },
   "engineering": {
     "ar": "هندسة البرمجيات",
     "en": "Software Engineering"
   },
   "engineeringCopy": {
-    "ar": "تعرّف على تصميم البرمجيات واختبارها وتطويرها بحيث يسهل صيانتها.",
-    "en": "Explore how to design, test, and build maintainable software."
+    "ar": "تعليم مبادئ هندسة البرمجيات وتحليل وتصميم الأنظمة وقواعد البيانات وتطوير التطبيقات وفق الممارسات الهندسية.",
+    "en": "Education in software engineering principles, systems analysis and design, databases, and application development using sound engineering practices."
   },
   "ai": {
     "ar": "الذكاء الاصطناعي",
     "en": "Artificial Intelligence"
   },
   "aiCopy": {
-    "ar": "تعرّف على مفاهيم الذكاء الاصطناعي وكيفية دمج أدواته في التطبيقات.",
-    "en": "Understand AI concepts and learn how to integrate AI tools into applications."
+    "ar": "تعلم مفاهيم الذكاء الاصطناعي واستخدام أدوات ⁦AI⁩ والنماذج اللغوية وتطبيقاتها العملية في تطوير البرمجيات.",
+    "en": "Learning artificial intelligence concepts, AI tools, language models, and their practical applications in software development."
   },
   "practical": {
-    "ar": "المشاريع العملية",
-    "en": "Practical Projects"
+    "ar": "المشروعات البرمجية",
+    "en": "Practical Software Projects"
   },
   "practicalCopy": {
-    "ar": "طبّق ما تعلّمته من خلال تمارين وأمثلة ومشاريع تجمع المهارات التي اكتسبتها.",
-    "en": "Apply what you learn through exercises, examples, and projects that bring your skills together."
+    "ar": "التعلم من خلال مشروعات برمجية عملية وتطبيق المفاهيم النظرية لبناء حلول حقيقية وتنمية المهارات الهندسية.",
+    "en": "Hands-on learning through software projects that apply theoretical concepts to real-world solutions and develop engineering skills."
   },
   "courseEmpty": {
     "ar": "الدورة الأولى قيد الإعداد",
@@ -109,44 +105,24 @@ const translations = {
     "en": "Source code, exercises, examples, and practical implementations will appear here when published."
   },
   "founderTitle": {
-    "ar": "وليد طرمان",
-    "en": "Waleed Truman"
+    "ar": "المهندس وليد طرمان",
+    "en": "Eng. Waleed Truman"
   },
   "role": {
-    "ar": "المؤسس والمدرّب",
-    "en": "Founder and instructor"
-  },
-  "bio": {
-    "ar": "وليد طرمان قائد فريق ومهندس برمجيات أول متكامل (Full-Stack)، يعمل في البرمجة منذ عام 2009. تشمل خبرته بناء برمجيات للمؤسسات وقيادة فرق التطوير، والعمل بتقنيات Python وDjango وDjango REST Framework وReact وNext.js وMySQL وPostgreSQL. يهتم بهندسة الذكاء الاصطناعي وتعليم هندسة البرمجيات بأسلوب عملي.",
-    "en": "Waleed Truman is a Team Lead and Senior Full-Stack Software Engineer with professional programming experience dating back to 2009. He has built enterprise software and led development teams, working with Python, Django, Django REST Framework, React, Next.js, MySQL, and PostgreSQL. His interests include AI engineering and practical software engineering education."
+    "ar": "مؤسس الأكاديمية ومدرّسها",
+    "en": "Founder & Instructor"
   },
   "servicesCopy": {
-    "ar": "تبدأ الأكاديمية بدورات مجانية متاحة للجميع. وقد تقدّم مستقبلاً الدورات المتخصصة والخدمات الموضّحة أدناه. ويتطلّب تقديم أي خدمة تجارية موافقة منفصلة من المؤسس والالتزام بالمتطلبات المعمول بها.",
-    "en": "The academy starts with free public courses. It may offer specialized courses and the services listed below in the future. Any commercial service requires separate owner authorization and is subject to applicable requirements."
-  },
-  "training": {
-    "ar": "تدريب فردي وجماعي",
-    "en": "Individual and group training"
+    "ar": "الدورات المجانية المتاحة للجميع هي أول ما تخطط الأكاديمية لتقديمه. توضّح المجالات السبعة أدناه توجهها التعليمي والمهني. وقد تشمل الأنشطة المستقبلية دورات متخصصة، وتدريبًا فرديًا وجماعيًا، وإرشادًا تقنيًا، واستشارات. ويتطلب أي نشاط تجاري موافقة منفصلة من المؤسس واستيفاء المتطلبات المعمول بها.",
+    "en": "Free public courses are the academy’s first planned offering. The seven focus areas below describe its educational and professional direction. Future activities may include specialized courses, individual and group training, technical mentoring, and consulting. Any commercial activity requires separate owner authorization and must meet applicable requirements."
   },
   "mentoring": {
     "ar": "الإرشاد التقني",
-    "en": "Technical mentoring"
-  },
-  "guidance": {
-    "ar": "استشارات في هندسة البرمجيات",
-    "en": "Software engineering consulting"
-  },
-  "review": {
-    "ar": "مراجعة الشيفرة",
-    "en": "Code review"
-  },
-  "graduation": {
-    "ar": "الإرشاد والإشراف التقني لمشاريع التخرج",
-    "en": "Graduation project mentoring and technical supervision"
+    "en": "Technical Mentoring"
   },
   "development": {
-    "ar": "التوجيه للتطوير المهني",
-    "en": "Professional development guidance"
+    "ar": "التوجيه المهني",
+    "en": "Career Guidance"
   },
   "academic": {
     "ar": "يهدف دعم مشاريع التخرج إلى مساعدة الطلاب على التعلّم وتنفيذ أعمالهم بأنفسهم. يتحمّل الطلاب مسؤولية إنجاز متطلباتهم الأكاديمية.",
@@ -165,8 +141,8 @@ const translations = {
     "en": "Message us on Messenger"
   },
   "founded": {
-    "ar": "أسّسها وليد طرمان · 9 ديسمبر 2026",
-    "en": "Founded by Waleed Truman · Established December 9, 2026"
+    "ar": "أسّسها م. وليد طرمان · 9 ديسمبر 2026",
+    "en": "Founded by Eng. Waleed Truman · Established December 9, 2026"
   },
   "rights": {
     "ar": "جميع الحقوق محفوظة.",
@@ -193,20 +169,12 @@ const translations = {
     "en": "Level"
   },
   "description": {
-    "ar": "كورسات وتدريب في البرمجة وهندسة البرمجيات والذكاء الاصطناعي، ومشروعات عملية واستشارات تقنية.",
-    "en": "Courses and training in programming, software engineering, and artificial intelligence, practical projects, and technical consulting."
-  },
-  "premium": {
-    "ar": "دورات متخصصة ودورات متميزة",
-    "en": "Specialized and premium courses"
+    "ar": "مبادرة تعليمية مستقلة عبر الإنترنت تركز على البرمجة وهندسة البرمجيات والذكاء الاصطناعي والمشروعات العملية.",
+    "en": "An independent online education initiative focused on programming, software engineering, artificial intelligence, and practical projects."
   },
   "consulting": {
-    "ar": "استشارات تقنية",
-    "en": "Technical consulting"
-  },
-  "practicalSoftware": {
-    "ar": "مشروعات برمجية عملية",
-    "en": "Practical software projects"
+    "ar": "الاستشارات التقنية",
+    "en": "Technical Consulting"
   },
   "pageTitle": {
     "ar": "أكاديمية أولز | OWLS Academy",
@@ -231,5 +199,97 @@ const translations = {
   "closeMenu": {
     "ar": "إغلاق قائمة التنقل",
     "en": "Close navigation menu"
+  },
+  "founderHeading": {
+    "ar": "تعرّف على مؤسس الأكاديمية ومدرّسك",
+    "en": "Meet Our Founder & Instructor"
+  },
+  "profession": {
+    "ar": "قائد فرق تطوير البرمجيات ومهندس الحلول التقنية",
+    "en": "Technical Lead & Solutions Architect"
+  },
+  "experience": {
+    "ar": "أكثر من 17 عامًا من الخبرة المهنية في مصر والمملكة العربية السعودية.",
+    "en": "More than 17 years of professional experience across Egypt and Saudi Arabia."
+  },
+  "career": {
+    "ar": "بدأ مسيرته المهنية في مايو 2009.",
+    "en": "Professional career began in May 2009."
+  },
+  "linkedin": {
+    "ar": "المهندس وليد طرمان على لينكدإن",
+    "en": "Eng. Waleed Truman on LinkedIn"
+  },
+  "founderBackground": {
+    "ar": "مهندس برمجيات بخبرة مهنية تزيد على 17 عامًا في تطوير البرمجيات وتصميم الحلول التقنية وقيادة فرق التطوير وتنفيذ الأنظمة المؤسسية في مصر والمملكة العربية السعودية.",
+    "en": "A software engineering professional with over 17 years of experience in software development, solution architecture, technical leadership, and enterprise application delivery across Egypt and Saudi Arabia."
+  },
+  "qualifications": {
+    "ar": "المؤهلات التعليمية",
+    "en": "Educational qualifications"
+  },
+  "degree": {
+    "ar": "بكالوريوس هندسة الاتصالات (الإلكترونيات) – جامعة المنصورة.",
+    "en": "Bachelor's Degree in Communication Engineering (Electronics), Mansoura University."
+  },
+  "diploma": {
+    "ar": "دبلومة تطوير النظم – معهد تكنولوجيا المعلومات (⁦ITI⁩).",
+    "en": "System Development Diploma, Information Technology Institute (ITI)."
+  },
+  "founderWork": {
+    "ar": "بدأ مسيرته المهنية عام 2009، وعمل على تطوير العديد من الأنظمة الجامعية والإدارية ومنصات إدارة المؤسسات والاجتماعات، إلى جانب تصميم قواعد البيانات وواجهات البرمجة وتكامل تطبيقات الذكاء الاصطناعي.",
+    "en": "Since beginning his professional career in 2009, he has contributed to the development of university information systems, enterprise applications, ERP platforms, meeting management solutions, database and API architectures, and AI-integrated applications."
+  },
+  "founderPurpose": {
+    "ar": "أسس أكاديمية أولز بهدف نقل خبرته العملية إلى الطلاب والمبرمجين، والربط بين المفاهيم الأكاديمية والتطبيقات الهندسية الحقيقية، ومساعدة المتعلمين على بناء مهارات تقنية قابلة للتطبيق في سوق العمل.",
+    "en": "He founded OWLS Academy to share his practical engineering experience, bridge the gap between academic learning and real-world software development, and help students and developers build practical technical skills."
+  },
+  "expertise": {
+    "ar": "الخبرات المهنية",
+    "en": "Professional expertise"
+  },
+  "architecture": {
+    "ar": "هندسة الحلول التقنية",
+    "en": "Solution Architecture"
+  },
+  "enterprise": {
+    "ar": "التطبيقات والأنظمة المؤسسية",
+    "en": "Enterprise Applications"
+  },
+  "leadership": {
+    "ar": "قيادة فرق التطوير",
+    "en": "Technical Leadership"
+  },
+  "fullStack": {
+    "ar": "تطوير التطبيقات المتكاملة",
+    "en": "Full-Stack Development"
+  },
+  "databaseApi": {
+    "ar": "تصميم قواعد البيانات وواجهات البرمجة",
+    "en": "Database and API Design"
+  },
+  "aiIntegration": {
+    "ar": "تكامل تطبيقات الذكاء الاصطناعي",
+    "en": "AI Integration"
+  },
+  "mentoringCopy": {
+    "ar": "توجيه الطلاب والمبرمجين في مسارات التعلم وتطوير المهارات ومراجعة الأكواد والإرشاد في المشروعات ومشروعات التخرج.",
+    "en": "Guidance for students and developers in learning paths, skills development, code review, software projects, and graduation-project mentoring."
+  },
+  "consultingCopy": {
+    "ar": "تحليل المشكلات التقنية وتصميم الحلول البرمجية وتقييم التقنيات وهندسة الأنظمة وتقديم التوجيه التقني.",
+    "en": "Technical problem analysis, software solution design, technology evaluation, systems architecture, and technical guidance."
+  },
+  "developmentCopy": {
+    "ar": "مساعدة الطلاب والمبرمجين على اختيار المسارات المهنية وتنمية المهارات والاستعداد للمقابلات التقنية وسوق العمل.",
+    "en": "Helping students and developers choose career paths, develop skills, and prepare for technical interviews and the job market."
+  },
+  "stat": {
+    "ar": "⁦17+⁩",
+    "en": "17+"
+  },
+  "focusNav": {
+    "ar": "المجالات",
+    "en": "Focus Areas"
   }
 };
